@@ -1,6 +1,5 @@
 # Dark Meta Telegram Bot
 
-> **Critical security warning:** the current Telegram bot token was shared in plaintext during setup. Rotate it immediately with `@BotFather` using `/revoke`, update your deployment secrets, and never commit the replacement token to the repository.
 
 ## Overview
 
