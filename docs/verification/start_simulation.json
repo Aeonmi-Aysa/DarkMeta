@@ -1,0 +1,25 @@
+{
+  "text": "**Dark Meta online.**\n\nTest, step carefully. I handle books, music, Aeonmi, commissions, payment rails, and sharp conversation.\n\nPick a lane below or just talk.",
+  "parse_mode": "Markdown",
+  "buttons": [
+    [
+      "Books",
+      "Music"
+    ],
+    [
+      "Radio",
+      "Socials"
+    ],
+    [
+      "Site",
+      "Aeonmi"
+    ],
+    [
+      "Commission",
+      "Pay"
+    ],
+    [
+      "Chat"
+    ]
+  ]
+}

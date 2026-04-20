@@ -1,0 +1,12 @@
+version: '3.9'
+services:
+  darkmeta-bot:
+    build: .
+    container_name: darkmeta-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./:/app
